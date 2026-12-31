@@ -5,8 +5,9 @@ Usage: sudo ./backup.sh <team>
 Error: Team folder /srv/nothing does not exist.
 
 ===== TEST 3: SUCCESSFUL SALES BACKUP =====
+tar: Removing leading `/' from member names
 Backup created successfully: /srv/backups/sales264_2026-12-31.tar.gz
 
 ===== TEST 4: BACKUP ARCHIVE CONTENTS =====
-sales264/
-sales264/target.txt
+srv/sales264/
+srv/sales264/target.txt

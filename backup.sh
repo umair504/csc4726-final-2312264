@@ -16,6 +16,6 @@ fi
 DATE=$(date +%Y-%m-%d)
 BACKUP="/srv/backups/${TEAM}_${DATE}.tar.gz"
 
-tar -czf "$BACKUP" -C /srv "$TEAM"
+tar -czf "$BACKUP" "/srv/$TEAM"
 
 echo "Backup created successfully: $BACKUP"

@@ -1,0 +1,2 @@
+30 2 * * * /home/umair/csc4726-final-2312264/backup.sh sales264
+30 2 * * * /home/umair/csc4726-final-2312264/backup.sh hr264

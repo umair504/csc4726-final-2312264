@@ -1,0 +1,14 @@
+===== GROUPS =====
+sales264:x:1012:sara264,ali264
+hr264:x:1013:omar264,zara264
+
+===== USERS =====
+uid=1011(ali264) gid=1012(sales264) groups=1012(sales264)
+uid=1008(sara264) gid=1014(sara264) groups=1014(sara264),1012(sales264)
+uid=1009(omar264) gid=1015(omar264) groups=1015(omar264),1013(hr264)
+uid=1010(zara264) gid=1016(zara264) groups=1016(zara264),1013(hr264)
+
+===== FOLDER OWNERSHIP AND PERMISSIONS =====
+drwx------ 2 root root     4096 Dec 31 19:42 /srv/backups
+drwxrws--- 2 root hr264    4096 Dec 31 19:42 /srv/hr264
+drwxrws--- 2 root sales264 4096 Dec 31 19:42 /srv/sales264

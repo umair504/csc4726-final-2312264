@@ -1,0 +1,12 @@
+===== TEST 1: MISSING ARGUMENT =====
+Usage: sudo ./backup.sh <team>
+
+===== TEST 2: NON-EXISTENT TEAM =====
+Error: Team folder /srv/nothing does not exist.
+
+===== TEST 3: SUCCESSFUL SALES BACKUP =====
+Backup created successfully: /srv/backups/sales264_2026-12-31.tar.gz
+
+===== TEST 4: BACKUP ARCHIVE CONTENTS =====
+sales264/
+sales264/target.txt

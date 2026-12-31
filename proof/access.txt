@@ -1,0 +1,10 @@
+===== SALES FOLDER LONG LISTING =====
+total 4
+-rw-rw---- 1 ali264 sales264 33 Dec 31 19:59 target.txt
+
+===== FILE CONTENTS =====
+sales target 100
+checked by sara
+
+===== HR USER ACCESS TEST =====
+ls: cannot open directory '/srv/sales264': Permission denied
